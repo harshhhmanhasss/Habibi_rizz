@@ -1,0 +1,255 @@
+{
+  "onboarding": {
+    "PREFERENCES": "Tafdilat",
+    "ChoosePreferredText": "Ikhtar ellugha, ellahja, w style elli t7ebo. T2dar tghayirhom ay waqt ba3d keda.",
+    "Back": "Erga3",
+    "StartRizzing": "Ebda2 Rizzing"
+  },
+  "Paywall": {
+    "TryFor": "Jarrib B",
+    "FREE": "Majanan",
+    "SubscriptionPlan": "Ba3d keda bas $6.99 / esbou3",
+    "SubscriptionPlans": "Thumm faqat $6.99 / usbou3iyan",
+    "2daysfreetrial": "2 ayyam tajriba majania",
+    "TrialDay": "Yom wa7ed majanan",
+    "TrialDays": "{{count}} ayyam majania",
+    "TrialWeek": "Osbou3 wa7ed majanan",
+    "TrialWeeks": "{{count}} asabi3 majania",
+    "TrialMonth": "Shahr wa7ed majanan",
+    "TrialMonths": "{{count}} ash3or majania",
+    "GameChanger": "Yalla dee app ghayyar kol 7aya!",
+    "Description1": "El pickup lines 3am tebqaa smooth w khtira. Ma 3endhash shee shaklo el confidence dee. 5adasat 3ala 3 matches jadde!",
+    "GettingMarried": "Akher marra 3amilat date akher!",
+    "Description2": "El personalized lines at bada2 ye3melo ashan hada el generic. Accepted eno ne5ruj saba3.",
+    "MoneyWorth": "Kelo he2aq el masare!",
+    "Description3": "A7san app 7amalat hada el sene. El AI suggestions incredible ba2aa w teshte3el 7a2i2i. 10/10!",
+    "ConfidenceBoost": "El confidence taba3i 5alaat el strato!",
+    "Description4": "Jarrabt out of curiosity w honest impression. El app fehe el context w personality. Incredible!",
+    "GameLevel": "Hada dating next level",
+    "Description5": "Ma 7asabt app y2dar ye3mel zay hada. Zay en 3endhak dating coach b jebek. Kelo he2aq masare!",
+    "NoRegrets": "A7san subscription akhet",
+    "Description6": "El ashabai salouni leesh 3am se5et matches. Eltakharham eno downloaded walla 7amalu kolo!",
+    "Unlimitedgenerations": "Tawlida bidoon 7ad",
+    "MultipleArabicdialects": "Kathir min allahjat al3arabia",
+    "ArabiziIntegration": "Idmaj Arabizi",
+    "weekly": " / Osbou3i",
+    "$6.99week": "$6.99 / esbou3",
+    "$59.99/year": "$59.99 / sana",
+    "$1.15week": "$1.15 / esbou3",
+    "continue": "Kamel",
+    "MAJORUPGRADE": "Rizz taba3ak 3emel Upgrade kbeer",
+    "habibi": "Habibi,",
+    "Launching": "Binaftah Habibi Rizz...",
+    "SubscriptionReniewText": "El ishtirak biytajaddad awtomaty ila iza 2tfa2toh min el settings abl ma y5las el fatra el 7alia b 24 sa3a. El dfa3 haykoon 3ala iTunes account. Shof el shorout & el siyasa."
+  },
+  "PickupLine": {
+    "PICKUPS": "Pickups",
+    "getAPickupLine": "Hsal 3ala Pickup Line",
+    "COPY": "Nassakh",
+    "COPIED": "Tnsa5",
+    "Reason": "Enti el sabab elly ommi bit2olli meen hal bint, bas ana lesa ma ba3rifesh.",
+    "Translation": "Tarjama: ",
+    "CookingUp": "3am na3mel Rizz...",
+    "getAnother": "a7sal 3ala akhar",
+    "CANCEL": "Elgha"
+  },
+  "HomeScreen": {
+    "CONSERVATIVE": "muhafiz",
+    "RespectfulAndSincere": "muhtaram w sadiq",
+    "PLAYFUL": "marih",
+    "TeasingCheeky": "dhaki w mazih",
+    "CONFIDENT": "wathiq",
+    "Straightforward": "sarih w jari'",
+    "FLIRTY": "ghazali",
+    "SeductivePlayful": "sahir w marih",
+    "AddManually": "adif yadanian",
+    "UploadScreenshot": "hamil laqtat shasha",
+    "AcceptsConversations": "yaqbal almuhadathat aw taswir alprofile",
+    "Modest": "mutawadi3",
+    "RespectfulSincere": "muhtaram w sadiq",
+    "Playful": "marih",
+    "SASSY": "jari'"
+  },
+  "AddManually": {
+    "THEIRMESSAGE": "Risalt-hom",
+    "TextInputPlaceHolder": "Paste aw ktob risalt-hom hena",
+    "OptionalContext": "Siya2 Ikhtiyari",
+    "PlaceHolderText": "Idina clue 3an el mawdo3...",
+    "CopyText": "Enti zay el shams, ma btishri2 ella w el donya t7la.",
+    "COPY": "Nassakh",
+    "COPIED": "Tnsa5",
+    "REGENERATE": "A3mel Tawlida Tani",
+    "RIZZREPLY": "Riz Riblay"
+  },
+  "uploadScreenShot": {
+    "CookingUp": "3am na3mel Rizz...",
+    "ScreenShotText": "Ya3ni iza bprove it, sho b5od bdalha? 😉",
+    "Translation": "Tarjama: Iza sabit, sho b5od bdalha?",
+    "Regenerate": "A3mel Tani",
+    "NewScreenshot": "Skrinshot Jadid",
+    "Copy": "Copy",
+    "COPIED": "Tnsa5",
+    "REGENERATE": "A3mel Tani",
+    "GENERATE": "Tawlida"
+  },
+  "LanguageModal": {
+    "English": "Inglizi",
+    "Arabic": "Arabi",
+    "Arabizi": "Arabizi",
+    "EnglishOnly": "Inglizi bas",
+    "ArabicScript": "Khat Arabi",
+    "ArabiziLatin": "Arabi bil 7orouf latin",
+    "SelectLanguage": "Ikhtar lugha",
+    "SelectDialect": "Ikhtar lahja",
+    "SelectTrait": "Ikhtar sifaa"
+  },
+  "PersonalityTrait": {
+    "Conservative": "Mohafiz",
+    "Playful": "La3eb",
+    "Confident": "Wathi2",
+    "Flirty": "Ghazzal",
+    "Modest": "Motawade3",
+    "FemalePlayful": "La3eba",
+    "Sassy": "Mash3ara",
+    "FemaleFlirty": "Ghazzala",
+    "RespectfulAndSincere": "Mo7tarama wa Sadeqa",
+    "TeasingAndCheeky": "Meshba3a wa La3eba",
+    "StraightforwardAndDirect": "Moshara7a wa Mobashara",
+    "SeductiveAndPlayful": "Ghazala wa La3eba",
+    "Straightforward": "Moshara7"
+  },
+  "MenuSheet": {
+    "RateUs": "Qayimna",
+    "Preferences": "Tafdilat",
+    "EmailUs": "B3tlna Email",
+    "PrivacyPolicyText": "Siyasa El Khososiya • Shorout w A7kam",
+    "GenZMode": "Mode Gen Z",
+    "Dialect": "Lahja",
+    "Language": "Lugha",
+    "Trait": "Sifa",
+    "Gender": "Jins",
+    "Male": "Zakara",
+    "Female": "Ontha",
+    "amhabibi": "Ana habibi",
+    "amhabibti": "Ana habibti",
+    "ChangesSavedAutomatically": "Taghyirat btet7afaz awtomaty"
+  },
+  "arabicDialects": {
+    "levantine": "Levantine",
+    "egyptian": "Masri",
+    "gulf": "Khaleeji",
+    "iraqi": "3iraqi",
+    "northAfrican": "Maghrebi",
+
+    "levantineSubtitle": "Lebnani, Soori, Falastini, Ordoni",
+    "egyptianSubtitle": "Lahja Masriyya",
+    "gulfSubtitle": "Saudi, Emirati, Kuwaiti, Qatari, Bahraini",
+    "iraqiSubtitle": "Lahja 3iraqiyya",
+    "northAfricanSubtitle": "Maghrebi: Maghribi, Jazairi, Tounsi",
+
+    "lebanese": "Lebnani",
+    "lebaneseSubtitle": "Lahja Lebnaniyye",
+
+    "palestinian": "Falastini",
+    "palestinianSubtitle": "Lahja Falastiniyye",
+
+    "jordanian": "Ordoni",
+    "jordanianSubtitle": "Lahja Ordoniyye",
+
+    "moroccan": "Maghribi",
+    "moroccanSubtitle": "Lahja Maghribiyya",
+
+    "algerian": "Jazairi",
+    "algerianSubtitle": "Lahja Jazairiyya",
+
+    "syrian": "Soori",
+    "syrianSubtitle": "Lahja Sooriyya",
+
+    "sudanese": "Sudani",
+    "sudaneseSubtitle": "Lahja Sudaneyya",
+
+    "somali": "Somali",
+    "somaliSubtitle": "Lahja Somaliyya",
+
+    "yemeni": "Yemeni",
+    "yemeniSubtitle": "Lahja Yemeniyya",
+
+    "tunisian": "Tounsi",
+    "tunisianSubtitle": "Lahja Tounsiyya",
+
+    "saudi": "Saudi",
+    "saudiSubtitle": "Lahja Sa3udiyya",
+
+    "emirati": "Emirati",
+    "emiratiSubtitle": "Lahja Emaratiyya",
+
+    "kuwaiti": "Kuwaiti",
+    "kuwaitiSubtitle": "Lahja Kuwaitiyya",
+
+    "qatari": "Qatari",
+    "qatariSubtitle": "Lahja Qatariyya",
+
+    "bahraini": "Bahraini",
+    "bahrainiSubtitle": "Lahja Bahrainiyya",
+
+    "omani": "Omani",
+    "omaniSubtitle": "Lahja Omaniyya",
+
+    "libyan": "Libyi",
+    "libyanSubtitle": "Lahja Libiyya",
+
+    "mauritanian": "Moritani",
+    "mauritanianSubtitle": "Lahja Moritaniyya",
+
+    "djiboutian": "Jibooti",
+    "djiboutianSubtitle": "Lahja Jibootiyya",
+
+    "comorian": "Qamari",
+    "comorianSubtitle": "Lahja Qamariyya"
+  },
+  "RateUs": {
+    "RateUsTitle": "Qayimna",
+    "RateUsMessage": "Iza bte7eb tsta3mel Habibi Rizz, khod lahza w qayimna. Ra2yak bise3dna n7assin w nwasal la aktar nas.",
+    "Cancel": "Ilgha2",
+    "Submit": "Irsal"
+  },
+  "PrivacyPolicy": {
+    "Title": "Siyaset El Khososiya",
+    "TabTerms": "El Shorout w El Ahkam",
+    "Section1Title": "1. El Ma3loumat Elli Njamo3ha",
+    "Section1Desc": "Njamo3 el anwa3 el ma3loumat hadhi kif testa3mel HabibiRizz:",
+
+    "PersonalInfoTitle": "a. El Ma3loumat El Shakhsiya",
+    "PersonalInfoChat": "Screenshots ta3 el chat: Ki t7ammel screenshots ta3 el chat bach el AI y3tik reponses, njamo3 el contenu mte3hom, elli ynajjem ykoun fih ma3loumat shakhsiya kif el asami, el messages, w ay details elli t3arref bik.",
+    "PersonalInfoGender": "Tafadhel El Jins: Tnajjem ta3ti ma3loumat 3la el jins (kif rajel wala mra) bach tjiblek pick-up lines makhso9a bik.",
+    "PersonalInfoContact": "Ma3loumat El Contact: Ki t3ayet lena 3la support wala tessta3mel el app bach tsa2el, njamo3 esmak, email mte3ek wala details okhra elli ta3tiha.",
+    "PersonalInfoAccount": "Details ta3 el Compte: Ki t3mel compte, njamo3 email mte3ek wala ay haja ta3mel biha auth.",
+
+    "DeviceInfoTitle": "b. Ma3loumat Ta3 El Device w El Ist3mal",
+    "DeviceInfoDevice": "Ma3loumat ta3 el Device: Njamo3 details 3la el device elli testa3mel bih el app, kif el modèle, OS, el ID unique mte3 el device, w el IP address.",
+    "DeviceInfoUsage": "Data ta3 el Ist3mal: Njamo3 info 3la kifesh testa3mel el app, kif el features elli testa3melhom, el waqt, w el actions (kif t7ammel screenshots wala ta3mel responses).",
+    "DeviceInfoLocation": "Info ta3 el Location: Nnajjem n3arfo el location ta3ek b el IP bach n7amiwek w na3mlou el expérience mte3ek a7san (kif n3arfo logins ghair 3adi).",
+
+    "OtherDataTitle": "c. Data Okhra",
+    "OtherDataAnalytics": "Data ta3 El Analytics: Nista3mlou services ta3 analytics 3and 3bed okhra bach njamo3 data anonym mte3 el usage ta3 el app w na7senouh.",
+    "OtherDataCookies": "Cookies w Technologies ta3 El Tracking: El app tnajjem testa3mel cookies wala tech okhra bach t3arref activity w tafadhel ta3ek.",
+
+    "Section2Title": "2. Kifesh Nista3mlou El Info Mte3ek",
+    "Section2Intro": "Nista3mlou el info li njamo3naha lil asbab hadhi:",
+    "Section2Purpose1": "- Bach N3tiw w Na7seno El Services: Bach n3adjou screenshots, na3mlou responses b el AI, w na3tiw pick-up lines makhso9in.",
+    "Section2Purpose2": "- Personalisation: Bach na3tiwlek pick-up lines 3la 7asab el jins elli t3tiha.",
+    "Section2Purpose3": "- Analytics w El Improvement: Bach n3arfou kifesh testa3mel el app w na7senou el fonctionnalités.",
+    "Section2Purpose4": "- Sécurité: Bach n7amiw el app w el users men el fraud, accès ghair mashrou3, wala ay est3mal ghair sah.",
+    "Section2Purpose5": "- Communication: Bach nrodou 3la sou2alak, n3awnouk fi support, wala nb3thoulk updates 3la el app.",
+    "Section2Purpose6": "- Respect El Kanoun: Bach ntab3ou el lois w el règlements elli mawjoudin."
+  },
+
+  "TermsConditions": {
+    "Title": "El Shorout w El Ahkam",
+    "Section1Title": "1. El Mawaf9a 3la El Shorout",
+    "Section1Desc": "Ki testa3mel HabibiRizz, enti ta9bel el shorout hadhom. Ki ma ta9belsh, 9af el ist3mal mte3 el app.",
+
+    "Section2Title": "2. Mas2ouliyet El User",
+    "Section2Desc": "Enti mas2oul 3la el confidentialité ta3 el compte mte3ek w 3la el respect ta3 el lois elli mawjoudin."
+  }
+}

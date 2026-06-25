@@ -1,0 +1,121 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+	<dict>
+		<key>BGTaskSchedulerPermittedIdentifiers</key>
+		<array>
+			<string>com.yourapp.refresh</string>
+			<string>com.yourapp.cleanup</string>
+		</array>
+		<key>CFBundleDevelopmentRegion</key>
+		<string>en</string>
+		<key>CFBundleDisplayName</key>
+		<string>Habibi Rizz</string>
+		<key>CFBundleExecutable</key>
+		<string>$(EXECUTABLE_NAME)</string>
+		<key>CFBundleIdentifier</key>
+		<string>$(PRODUCT_BUNDLE_IDENTIFIER)</string>
+		<key>CFBundleInfoDictionaryVersion</key>
+		<string>6.0</string>
+		<key>CFBundleName</key>
+		<string>$(PRODUCT_NAME)</string>
+		<key>CFBundlePackageType</key>
+		<string>APPL</string>
+		<key>CFBundleShortVersionString</key>
+		<string>$(MARKETING_VERSION)</string>
+		<key>CFBundleSignature</key>
+		<string>????</string>
+		<key>CFBundleURLTypes</key>
+		<array>
+			<dict>
+				<key>CFBundleTypeRole</key>
+				<string>Editor</string>
+				<key>CFBundleURLName</key>
+				<string></string>
+				<key>CFBundleURLSchemes</key>
+				<array />
+			</dict>
+		</array>
+		<key>CFBundleVersion</key>
+		<string>$(CURRENT_PROJECT_VERSION)</string>
+		<key>LSApplicationQueriesSchemes</key>
+		<array>
+			<string>itms-apps</string>
+		</array>
+		<key>LSRequiresIPhoneOS</key>
+		<true />
+		<key>NSAppTransportSecurity</key>
+		<dict>
+			<key>NSAllowsArbitraryLoads</key>
+			<false />
+			<key>NSAllowsLocalNetworking</key>
+			<true />
+		</dict>
+		<key>NSCameraUsageDescription</key>
+		<string>We need access to your camera to allow you to take photos for your profile and
+			appointments.</string>
+		<key>NSLocationAlwaysAndWhenInUseUsageDescription</key>
+		<string>We need your location to show you on the map and help you select locations
+			accurately.</string>
+		<key>NSLocationWhenInUseUsageDescription</key>
+		<string>We need your location to show you on the map and help you select locations
+			accurately.</string>
+		<key>NSPhotoLibraryUsageDescription</key>
+		<string>We need access to your photo library to allow you to upload photos for your profile
+			and appointments.</string>
+		<key>NSUserTrackingUsageDescription</key>
+		<string>We use this to deliver personalized experience and measure app performance.</string>
+		<key>RCTNewArchEnabled</key>
+		<true />
+		<key>UIAppFonts</key>
+		<array>
+			<string>NeueMontreal-Bold.otf</string>
+			<string>NeueMontreal-BoldItalic.otf</string>
+			<string>NeueMontreal-Italic.otf</string>
+			<string>NeueMontreal-Light.otf</string>
+			<string>NeueMontreal-LightItalic.otf</string>
+			<string>NeueMontreal-Medium.otf</string>
+			<string>NeueMontreal-MediumItalic.otf</string>
+			<string>NeueMontreal-Regular.otf</string>
+			<string>Syncopate-Bold.ttf</string>
+			<string>Syncopate-Regular.ttf</string>
+			<string>CedarvilleCursive-Regular.ttf</string>
+			<string>Inter-Bold.ttf</string>
+			<string>Inter-BoldItalic.ttf</string>
+			<string>Inter-ExtraBold.ttf</string>
+			<string>Inter-ExtraBoldItalic.ttf</string>
+			<string>Inter-ExtraLight.ttf</string>
+			<string>Inter-ExtraLightItalic.ttf</string>
+			<string>Inter-Italic.ttf</string>
+			<string>Inter-Light.ttf</string>
+			<string>Inter-LightItalic.ttf</string>
+			<string>Inter-Medium.ttf</string>
+			<string>Inter-MediumItalic.ttf</string>
+			<string>Inter-Regular.ttf</string>
+			<string>Inter-SemiBold.ttf</string>
+			<string>Inter-SemiBoldItalic.ttf</string>
+			<string>Inter-Thin.ttf</string>
+			<string>Inter-ThinItalic.ttf</string>
+		</array>
+		<key>UIBackgroundModes</key>
+		<array>
+			<string>fetch</string>
+			<string>processing</string>
+			<string>remote-notification</string>
+		</array>
+		<key>UILaunchStoryboardName</key>
+		<string>LaunchScreen</string>
+		<key>UIRequiredDeviceCapabilities</key>
+		<array>
+			<string>arm64</string>
+		</array>
+		<key>UIRequiresFullScreen</key>
+		<true />
+		<key>UISupportedInterfaceOrientations</key>
+		<array>
+			<string>UIInterfaceOrientationPortrait</string>
+		</array>
+		<key>UIViewControllerBasedStatusBarAppearance</key>
+		<false />
+	</dict>
+</plist>

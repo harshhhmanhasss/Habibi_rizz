@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "139305751556",
+    "project_id": "habibi-rizz",
+    "storage_bucket": "habibi-rizz.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:139305751556:android:928bb1664196607c6b1151",
+        "android_client_info": {
+          "package_name": "com.habibirizz"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDOb_lQ41HndByV2UIxJL8dSjEFmIhQYp0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
